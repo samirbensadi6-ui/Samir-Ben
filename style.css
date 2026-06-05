@@ -1,0 +1,54 @@
+/* CSS est une caisse à outil créer par nous meme et on utilises les outils de cette caisse css pour les distribuer au elements html voulu 
+/* pour mettre un commentaire */
+h1 {
+    color: red;
+}
+
+h2 {
+    color: green;
+}
+
+p {
+    color: green;
+}
+/*couleur de texte*/
+.bleu{
+    color: blue;
+}
+
+.rose{
+    color: pink;
+}
+/* Titre*/
+h3 {
+    font-size: 50px;
+    color: #E51E35;
+}
+
+p{
+    font-size: 19px;
+    color: black;
+}
+/* font size pour definir la taille*/
+
+/*nom de la classe choisi par nous meme*/
+.bg-red-vif{
+    background-color: #E51E35;
+}
+
+.bg-rouge-pale{
+    background-color:#FFD7D7;
+}
+
+li {
+    font-weight: 600;
+}
+/* une classe un job*/
+.gras{
+    font-weight: 600;
+    color: blue;
+}
+
+.taille{
+    font-weight: 200;
+}
